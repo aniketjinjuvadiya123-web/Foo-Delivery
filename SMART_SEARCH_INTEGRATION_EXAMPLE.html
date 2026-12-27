@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Search - Integration Example</title>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f5f5;
+            color: #1f2937;
+        }
+
+        /* Navbar/Header */
+        .navbar {
+            background: white;
+            padding: 12px 20px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 20px;
+            color: #fc6c26;
+            text-decoration: none;
+        }
+
+        .navbar-actions {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .navbar-actions button {
+            background: none;
+            border: none;
+            padding: 8px;
+            cursor: pointer;
+            color: #1f2937;
+            font-size: 18px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .navbar-actions button:hover {
+            background: #f5f5f5;
+            color: #fc6c26;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            color: #fc6c26;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .section p {
+            color: #6b7280;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .code-block {
+            background: #f3f4f6;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 15px 0;
+            border-left: 4px solid #fc6c26;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e5e7eb;
+            color: #4b5563;
+        }
+
+        .feature-list li:before {
+            content: "✓ ";
+            color: #52c41a;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+
+        .btn-primary {
+            background: #fc6c26;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        .btn-primary:hover {
+            background: #e5531f;
+            transform: translateY(-2px);
+        }
+
+        .integration-note {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 15px 0;
+        }
+
+        .integration-note strong {
+            color: #1976d2;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR / HEADER -->
+<nav class="navbar">
+    <a href="#" class="navbar-brand">
+        <i class="fas fa-utensils"></i> FoodDash
+    </a>
+    <div class="navbar-actions">
+        <!-- Search icon will be inserted here by header-search-icon.js -->
+        <button title="Cart" class="navbar-cart">
+            <i class="fas fa-shopping-cart"></i>
+        </button>
+        <button title="Menu" class="navbar-menu">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+    
+    <!-- Title Section -->
+    <div class="section">
+        <h2>Smart Search Integration Example</h2>
+        <p>This page demonstrates how to integrate the Smart Search feature into your Food Delivery application.</p>
+        <p>The search icon (🔍) should appear in the header navigation bar above. Try clicking it!</p>
+    </div>
+
+    <!-- Features Section -->
+    <div class="section">
+        <h2>Features</h2>
+        <ul class="feature-list">
+            <li>Search for both food items and restaurants</li>
+            <li>Live results as you type (debounced)</li>
+            <li>Click to add items to cart directly from search</li>
+            <li>Navigate to restaurant menus</li>
+            <li>Keyboard shortcuts (Ctrl+K to open, Escape to close)</li>
+            <li>Mobile responsive design</li>
+            <li>Smooth animations and transitions</li>
+            <li>Secure API with prepared statements</li>
+        </ul>
+    </div>
+
+    <!-- Integration Code Section -->
+    <div class="section">
+        <h2>How to Integrate</h2>
+        <p>To add Smart Search to your application, follow these simple steps:</p>
+
+        <h3 style="margin-top: 20px; margin-bottom: 10px;">Step 1: Include Files</h3>
+        <p>Add these lines to the end of your template, just before closing &lt;/body&gt; tag:</p>
+        <div class="code-block">
+&lt;!-- Search Modal HTML & Styles --&gt;<br>
+&lt;?php include 'components/search-modal.html'; ?&gt;<br>
+<br>
+&lt;!-- Search JavaScript --&gt;<br>
+&lt;script src="/js/smart-search.js"&gt;&lt;/script&gt;<br>
+<br>
+&lt;!-- Header Search Icon --&gt;<br>
+&lt;script src="/js/header-search-icon.js"&gt;&lt;/script&gt;
+        </div>
+
+        <h3 style="margin-top: 20px; margin-bottom: 10px;">Step 2: Ensure Dependencies</h3>
+        <ul class="feature-list" style="margin-top: 15px;">
+            <li>Font Awesome 6.0+ is loaded (icons)</li>
+            <li>/db.php exists with getPDO() function</li>
+            <li>/api/smart_search.php exists (AJAX endpoint)</li>
+            <li>Database tables are populated (food_items, restaurants)</li>
+        </ul>
+
+        <h3 style="margin-top: 20px; margin-bottom: 10px;">Step 3: Test</h3>
+        <ol style="margin-left: 20px; color: #6b7280;">
+            <li>Reload your page</li>
+            <li>Look for search icon (🔍) in header</li>
+            <li>Click icon to open search modal</li>
+            <li>Type to search</li>
+        </ol>
+
+        <p style="margin-top: 20px; color: #52c41a; font-weight: 600;">✓ Done! Search is live.</p>
+    </div>
+
+    <!-- Keyboard Shortcuts Section -->
+    <div class="section">
+        <h2>Keyboard Shortcuts</h2>
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr style="border-bottom: 2px solid #e5e7eb;">
+                <th style="text-align: left; padding: 12px; color: #1f2937; font-weight: 600;">Shortcut</th>
+                <th style="text-align: left; padding: 12px; color: #1f2937; font-weight: 600;">Action</th>
+            </tr>
+            <tr style="border-bottom: 1px solid #e5e7eb;">
+                <td style="padding: 12px; font-family: monospace; color: #fc6c26; font-weight: 600;">Ctrl+K</td>
+                <td style="padding: 12px; color: #6b7280;">Open search modal</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #e5e7eb;">
+                <td style="padding: 12px; font-family: monospace; color: #fc6c26; font-weight: 600;">Cmd+K</td>
+                <td style="padding: 12px; color: #6b7280;">Open search modal (macOS)</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #e5e7eb;">
+                <td style="padding: 12px; font-family: monospace; color: #fc6c26; font-weight: 600;">Escape</td>
+                <td style="padding: 12px; color: #6b7280;">Close search modal</td>
+            </tr>
+            <tr>
+                <td style="padding: 12px; font-family: monospace; color: #fc6c26; font-weight: 600;">Enter</td>
+                <td style="padding: 12px; color: #6b7280;">Search (while typing)</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- API Documentation Section -->
+    <div class="section">
+        <h2>API Endpoint</h2>
+        <p>The Smart Search feature uses a simple REST API:</p>
+
+        <h3 style="margin-top: 20px; margin-bottom: 10px;">Request</h3>
+        <div class="code-block">
+GET /api/smart_search.php?q=pizza&limit=15
+        </div>
+
+        <h3 style="margin-top: 20px; margin-bottom: 10px;">Response</h3>
+        <div class="code-block">
+{<br>
+&nbsp;&nbsp;"success": true,<br>
+&nbsp;&nbsp;"query": "pizza",<br>
+&nbsp;&nbsp;"foods": [<br>
+&nbsp;&nbsp;&nbsp;&nbsp;{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"id": 1,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"name": "Margherita Pizza",<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"price": "299.00",<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"restaurant_name": "Italian Kitchen",<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;],<br>
+&nbsp;&nbsp;"restaurants": [...],<br>
+&nbsp;&nbsp;"food_count": 5,<br>
+&nbsp;&nbsp;"restaurant_count": 2,<br>
+&nbsp;&nbsp;"total_results": 7<br>
+}
+        </div>
+
+        <div class="integration-note">
+            <strong>Note:</strong> The API automatically handles SQL injection prevention and XSS protection using PDO prepared statements and HTML escaping.
+        </div>
+    </div>
+
+    <!-- Customization Section -->
+    <div class="section">
+        <h2>Customization</h2>
+        <p>To customize the search colors to match your brand, add this CSS to your stylesheet:</p>
+
+        <div class="code-block">
+:root {<br>
+&nbsp;&nbsp;--primary-color: #fc6c26;      /* Brand color */<br>
+&nbsp;&nbsp;--primary-dark: #e5531f;       /* Darker shade */<br>
+&nbsp;&nbsp;--bg-secondary: #f5f5f5;       /* Light gray */<br>
+&nbsp;&nbsp;--text-primary: #1f2937;       /* Dark text */<br>
+&nbsp;&nbsp;--text-secondary: #6b7280;     /* Medium gray */<br>
+&nbsp;&nbsp;--success-color: #52c41a;      /* Green accent */<br>
+}
+        </div>
+
+        <p style="margin-top: 15px;">All colors in the search modal will automatically adapt to these CSS variables!</p>
+    </div>
+
+    <!-- Troubleshooting Section -->
+    <div class="section">
+        <h2>Troubleshooting</h2>
+
+        <h3 style="margin-top: 20px; margin-bottom: 10px;">❓ Search icon doesn't appear</h3>
+        <ul style="margin-left: 20px; color: #6b7280;">
+            <li>Check that header-search-icon.js is included</li>
+            <li>Press F12 to open browser console and check for errors</li>
+            <li>Verify that Font Awesome is loaded</li>
+            <li>Check that your header has a .navbar or &lt;header&gt; element</li>
+        </ul>
+
+        <h3 style="margin-top: 20px; margin-bottom: 10px;">❓ No search results appear</h3>
+        <ul style="margin-left: 20px; color: #6b7280;">
+            <li>Check that /api/smart_search.php exists</li>
+            <li>Verify database has food_items and restaurants tables</li>
+            <li>Check that database tables have data</li>
+            <li>Test API directly: Visit http://localhost/api/smart_search.php?q=test in browser</li>
+        </ul>
+
+        <h3 style="margin-top: 20px; margin-bottom: 10px;">❓ Styling looks wrong</h3>
+        <ul style="margin-left: 20px; color: #6b7280;">
+            <li>Check that search-modal.html is properly included</li>
+            <li>Check for CSS conflicts with existing styles</li>
+            <li>Clear browser cache (Ctrl+Shift+Delete)</li>
+            <li>Open DevTools (F12) and check for CSS errors</li>
+        </ul>
+    </div>
+
+    <!-- Documentation Links Section -->
+    <div class="section">
+        <h2>Documentation</h2>
+        <p>For detailed information, refer to these documentation files:</p>
+        <ul class="feature-list">
+            <li><strong>SMART_SEARCH_QUICK_START.md</strong> - 5-minute quick start guide</li>
+            <li><strong>SMART_SEARCH_DOCUMENTATION.md</strong> - Complete technical documentation</li>
+            <li><strong>SMART_SEARCH_VERIFICATION.md</strong> - Testing and verification checklist</li>
+            <li><strong>SMART_SEARCH_IMPLEMENTATION_SUMMARY.md</strong> - Overview and metrics</li>
+        </ul>
+    </div>
+
+</div>
+
+<!-- ============================================ -->
+<!-- IMPORTANT: Smart Search Modal & JavaScript  -->
+<!-- ============================================ -->
+<!-- Add these three lines to your page template -->
+
+<!-- Search Modal HTML & Styles -->
+<?php 
+// Uncomment and update path as needed:
+// include __DIR__ . '/components/search-modal.html'; 
+?>
+
+<!-- Search JavaScript -->
+<script src="./smart-search.js"></script>
+
+<!-- Header Search Icon -->
+<script src="./header-search-icon.js"></script>
+
+<!-- Note: Above scripts are simulated for demo. In real integration, use actual file paths. -->
+
+<script>
+    // Demo: Log when search modal is initialized
+    document.addEventListener('DOMContentLoaded', () => {
+        console.log('Page loaded. Smart Search is ready.');
+        console.log('Try pressing Ctrl+K to open search, or click the search icon in the header.');
+    });
+</script>
+
+</body>
+</html>

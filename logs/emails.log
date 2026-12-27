@@ -1,0 +1,1411 @@
+
+================================================================================
+[2026-01-26 18:51:09] Email Sent
+To: aniketjinjuvadiya@gmail.com
+Subject: New Order #1 - AD hptel
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>🔔 New Order Received!</h1>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi AD hptel team,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #1<br>
+                        <strong>Customer Name:</strong> Aniket<br>
+                        <strong>Phone:</strong> N/A<br>
+                        <strong>Order Time:</strong> 26-01-2026 18:51:09<br>
+                        <strong>Total Amount:</strong> ₹420.00
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Quantity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'></td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>2</td>
+            </tr>
+        
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'></td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+amreli
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        Please prepare this order and update the status in your dashboard.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-01-26 18:51:09] Email Sent
+To: aniketjinjuvadiya@gmail.com
+Subject: Order Confirmation #1 - Food Delivery
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .total { font-size: 18px; font-weight: bold; color: #667eea; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+                .status-badge { display: inline-block; background: #4CAF50; color: white; padding: 5px 15px; border-radius: 20px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>✓ Order Confirmed!</h1>
+                    <p>Your order has been placed successfully</p>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Aniket,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #1<br>
+                        <strong>Status:</strong> <span class='status-badge'>CONFIRMED</span><br>
+                        <strong>Restaurant:</strong> AD hptel<br>
+                        <strong>Order Time:</strong> 26-01-2026 18:51:09<br>
+                        <strong>Estimated Delivery:</strong> 30-45 minutes
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Qty</th>
+                                <th style='padding: 12px; text-align: right;'>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>13</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>2</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: right;'>₹200.00</td>
+            </tr>
+        
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>14</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: right;'>₹150.00</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info'>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Subtotal:</span>
+                            <span>₹350.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Delivery Charge:</span>
+                            <span>₹50.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Tax:</span>
+                            <span>₹20.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; border-top: 2px solid #667eea; padding-top: 10px; margin-top: 10px;' class='total'>
+                            <span>Total Amount:</span>
+                            <span>₹420.00</span>
+                        </div>
+                    </div>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+amreli
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        You can track your order status in your dashboard. We'll send you updates as your order progresses.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                    <p><a href='#' style='color: #667eea; text-decoration: none;'>Track Order</a> | <a href='#' style='color: #667eea; text-decoration: none;'>Help</a></p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-03-12 07:45:29] Email Sent
+To: aniketjinjuvadiya123@gmail.com
+Subject: New Order #1 - AD hotel
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>🔔 New Order Received!</h1>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi AD hotel team,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #1<br>
+                        <strong>Customer Name:</strong> Aniket<br>
+                        <strong>Phone:</strong> N/A<br>
+                        <strong>Order Time:</strong> 12-03-2026 07:45:29<br>
+                        <strong>Total Amount:</strong> ₹1,308.30
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Quantity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'></td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>4</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        Please prepare this order and update the status in your dashboard.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-03-12 07:45:29] Email Sent
+To: aniketjinjuvadiya123@gmail.com
+Subject: Order Confirmation #1 - Food Delivery
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .total { font-size: 18px; font-weight: bold; color: #667eea; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+                .status-badge { display: inline-block; background: #4CAF50; color: white; padding: 5px 15px; border-radius: 20px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>✓ Order Confirmed!</h1>
+                    <p>Your order has been placed successfully</p>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Aniket,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #1<br>
+                        <strong>Status:</strong> <span class='status-badge'>CONFIRMED</span><br>
+                        <strong>Restaurant:</strong> AD hotel<br>
+                        <strong>Order Time:</strong> 12-03-2026 07:45:29<br>
+                        <strong>Estimated Delivery:</strong> 30-45 minutes
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Qty</th>
+                                <th style='padding: 12px; text-align: right;'>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>4</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: right;'>₹1,196.00</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info'>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Subtotal:</span>
+                            <span>₹1,196.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Delivery Charge:</span>
+                            <span>₹50.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Tax:</span>
+                            <span>₹62.30</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; border-top: 2px solid #667eea; padding-top: 10px; margin-top: 10px;' class='total'>
+                            <span>Total Amount:</span>
+                            <span>₹1,308.30</span>
+                        </div>
+                    </div>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        You can track your order status in your dashboard. We'll send you updates as your order progresses.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                    <p><a href='#' style='color: #667eea; text-decoration: none;'>Track Order</a> | <a href='#' style='color: #667eea; text-decoration: none;'>Help</a></p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-03-26 13:58:41] Email Sent
+To: aniketjinjuvadiya123@gmail.com
+Subject: New Order #2 - AD hotel
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>🔔 New Order Received!</h1>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi AD hotel team,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #2<br>
+                        <strong>Customer Name:</strong> Aniket<br>
+                        <strong>Phone:</strong> N/A<br>
+                        <strong>Order Time:</strong> 26-03-2026 13:58:41<br>
+                        <strong>Total Amount:</strong> ₹366.45
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Quantity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'></td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        Please prepare this order and update the status in your dashboard.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-03-26 13:58:41] Email Sent
+To: hirenjinjuvadiya123@gmail.com
+Subject: Order Confirmation #2 - Food Delivery
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .total { font-size: 18px; font-weight: bold; color: #667eea; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+                .status-badge { display: inline-block; background: #4CAF50; color: white; padding: 5px 15px; border-radius: 20px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>✓ Order Confirmed!</h1>
+                    <p>Your order has been placed successfully</p>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Aniket,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #2<br>
+                        <strong>Status:</strong> <span class='status-badge'>CONFIRMED</span><br>
+                        <strong>Restaurant:</strong> AD hotel<br>
+                        <strong>Order Time:</strong> 26-03-2026 13:58:41<br>
+                        <strong>Estimated Delivery:</strong> 30-45 minutes
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Qty</th>
+                                <th style='padding: 12px; text-align: right;'>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: right;'>₹299.00</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info'>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Subtotal:</span>
+                            <span>₹299.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Delivery Charge:</span>
+                            <span>₹50.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Tax:</span>
+                            <span>₹17.45</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; border-top: 2px solid #667eea; padding-top: 10px; margin-top: 10px;' class='total'>
+                            <span>Total Amount:</span>
+                            <span>₹366.45</span>
+                        </div>
+                    </div>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        You can track your order status in your dashboard. We'll send you updates as your order progresses.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                    <p><a href='#' style='color: #667eea; text-decoration: none;'>Track Order</a> | <a href='#' style='color: #667eea; text-decoration: none;'>Help</a></p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-04-23 05:29:52] Email Sent
+To: aniketjinjuvadiya123@gmail.com
+Subject: New Order #3 - AD hotel
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>🔔 New Order Received!</h1>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi AD hotel team,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #3<br>
+                        <strong>Customer Name:</strong> Aniket<br>
+                        <strong>Phone:</strong> N/A<br>
+                        <strong>Order Time:</strong> 23-04-2026 05:29:52<br>
+                        <strong>Total Amount:</strong> ₹366.45
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Quantity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'></td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        Please prepare this order and update the status in your dashboard.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-04-23 05:29:52] Email Sent
+To: hirenjinjuvadiya123@gmail.com
+Subject: Order Confirmation #3 - Food Delivery
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .total { font-size: 18px; font-weight: bold; color: #667eea; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+                .status-badge { display: inline-block; background: #4CAF50; color: white; padding: 5px 15px; border-radius: 20px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>✓ Order Confirmed!</h1>
+                    <p>Your order has been placed successfully</p>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Aniket,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #3<br>
+                        <strong>Status:</strong> <span class='status-badge'>CONFIRMED</span><br>
+                        <strong>Restaurant:</strong> AD hotel<br>
+                        <strong>Order Time:</strong> 23-04-2026 05:29:52<br>
+                        <strong>Estimated Delivery:</strong> 30-45 minutes
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Qty</th>
+                                <th style='padding: 12px; text-align: right;'>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: right;'>₹299.00</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info'>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Subtotal:</span>
+                            <span>₹299.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Delivery Charge:</span>
+                            <span>₹50.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Tax:</span>
+                            <span>₹17.45</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; border-top: 2px solid #667eea; padding-top: 10px; margin-top: 10px;' class='total'>
+                            <span>Total Amount:</span>
+                            <span>₹366.45</span>
+                        </div>
+                    </div>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        You can track your order status in your dashboard. We'll send you updates as your order progresses.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                    <p><a href='#' style='color: #667eea; text-decoration: none;'>Track Order</a> | <a href='#' style='color: #667eea; text-decoration: none;'>Help</a></p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-07-04 15:47:13] Email Sent
+To: hirenjinjuvadiya123@gmail.com
+Subject: New Order #4 - Jay mataji
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>🔔 New Order Received!</h1>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Jay mataji team,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #4<br>
+                        <strong>Customer Name:</strong> Aniket<br>
+                        <strong>Phone:</strong> N/A<br>
+                        <strong>Order Time:</strong> 04-07-2026 15:47:13<br>
+                        <strong>Total Amount:</strong> ₹367.50
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Quantity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>Pizza</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        Please prepare this order and update the status in your dashboard.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-07-04 15:47:13] Email Sent
+To: hirenjinjuvadiya123@gmail.com
+Subject: Order Confirmation #4 - Food Delivery
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .total { font-size: 18px; font-weight: bold; color: #667eea; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+                .status-badge { display: inline-block; background: #4CAF50; color: white; padding: 5px 15px; border-radius: 20px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>✓ Order Confirmed!</h1>
+                    <p>Your order has been placed successfully</p>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Aniket,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #4<br>
+                        <strong>Status:</strong> <span class='status-badge'>CONFIRMED</span><br>
+                        <strong>Restaurant:</strong> Jay mataji<br>
+                        <strong>Order Time:</strong> 04-07-2026 15:47:13<br>
+                        <strong>Estimated Delivery:</strong> 30-45 minutes
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Qty</th>
+                                <th style='padding: 12px; text-align: right;'>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>3</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: right;'>₹300.00</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info'>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Subtotal:</span>
+                            <span>₹300.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Delivery Charge:</span>
+                            <span>₹50.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Tax:</span>
+                            <span>₹17.50</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; border-top: 2px solid #667eea; padding-top: 10px; margin-top: 10px;' class='total'>
+                            <span>Total Amount:</span>
+                            <span>₹367.50</span>
+                        </div>
+                    </div>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        You can track your order status in your dashboard. We'll send you updates as your order progresses.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                    <p><a href='#' style='color: #667eea; text-decoration: none;'>Track Order</a> | <a href='#' style='color: #667eea; text-decoration: none;'>Help</a></p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-07-04 15:51:01] Email Sent
+To: hirenjinjuvadiya123@gmail.com
+Subject: New Order #5 - Jay mataji
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>🔔 New Order Received!</h1>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Jay mataji team,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #5<br>
+                        <strong>Customer Name:</strong> Aniket<br>
+                        <strong>Phone:</strong> N/A<br>
+                        <strong>Order Time:</strong> 04-07-2026 15:51:01<br>
+                        <strong>Total Amount:</strong> ₹366.45
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Quantity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>panjabi thali</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        Please prepare this order and update the status in your dashboard.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-07-04 15:51:01] Email Sent
+To: hirenjinjuvadiya123@gmail.com
+Subject: Order Confirmation #5 - Food Delivery
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .total { font-size: 18px; font-weight: bold; color: #667eea; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+                .status-badge { display: inline-block; background: #4CAF50; color: white; padding: 5px 15px; border-radius: 20px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>✓ Order Confirmed!</h1>
+                    <p>Your order has been placed successfully</p>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Aniket,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #5<br>
+                        <strong>Status:</strong> <span class='status-badge'>CONFIRMED</span><br>
+                        <strong>Restaurant:</strong> Jay mataji<br>
+                        <strong>Order Time:</strong> 04-07-2026 15:51:01<br>
+                        <strong>Estimated Delivery:</strong> 30-45 minutes
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Qty</th>
+                                <th style='padding: 12px; text-align: right;'>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>2</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: right;'>₹299.00</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info'>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Subtotal:</span>
+                            <span>₹299.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Delivery Charge:</span>
+                            <span>₹50.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Tax:</span>
+                            <span>₹17.45</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; border-top: 2px solid #667eea; padding-top: 10px; margin-top: 10px;' class='total'>
+                            <span>Total Amount:</span>
+                            <span>₹366.45</span>
+                        </div>
+                    </div>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        You can track your order status in your dashboard. We'll send you updates as your order progresses.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                    <p><a href='#' style='color: #667eea; text-decoration: none;'>Track Order</a> | <a href='#' style='color: #667eea; text-decoration: none;'>Help</a></p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-07-12 13:58:59] Email Sent
+To: aniketjinjuvadiya123@gmail.com
+Subject: New Order #6 - AD hotel
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>🔔 New Order Received!</h1>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi AD hotel team,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #6<br>
+                        <strong>Customer Name:</strong> Aniket Jinjuvadiya<br>
+                        <strong>Phone:</strong> N/A<br>
+                        <strong>Order Time:</strong> 12-07-2026 13:58:59<br>
+                        <strong>Total Amount:</strong> ₹156.45
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Quantity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>Burger</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        Please prepare this order and update the status in your dashboard.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-07-12 13:58:59] Email Sent
+To: aniketjinjuvadiya@gmail.com
+Subject: Order Confirmation #6 - Food Delivery
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .total { font-size: 18px; font-weight: bold; color: #667eea; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+                .status-badge { display: inline-block; background: #4CAF50; color: white; padding: 5px 15px; border-radius: 20px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>✓ Order Confirmed!</h1>
+                    <p>Your order has been placed successfully</p>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Aniket Jinjuvadiya,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #6<br>
+                        <strong>Status:</strong> <span class='status-badge'>CONFIRMED</span><br>
+                        <strong>Restaurant:</strong> AD hotel<br>
+                        <strong>Order Time:</strong> 12-07-2026 13:58:59<br>
+                        <strong>Estimated Delivery:</strong> 30-45 minutes
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Qty</th>
+                                <th style='padding: 12px; text-align: right;'>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>14</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: right;'>₹99.00</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info'>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Subtotal:</span>
+                            <span>₹99.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Delivery Charge:</span>
+                            <span>₹50.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Tax:</span>
+                            <span>₹7.45</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; border-top: 2px solid #667eea; padding-top: 10px; margin-top: 10px;' class='total'>
+                            <span>Total Amount:</span>
+                            <span>₹156.45</span>
+                        </div>
+                    </div>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        You can track your order status in your dashboard. We'll send you updates as your order progresses.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                    <p><a href='#' style='color: #667eea; text-decoration: none;'>Track Order</a> | <a href='#' style='color: #667eea; text-decoration: none;'>Help</a></p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-07-12 14:03:32] Email Sent
+To: aniketjinjuvadiya123@gmail.com
+Subject: New Order #7 - THAKOR HOTEL
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>🔔 New Order Received!</h1>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi THAKOR HOTEL team,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #7<br>
+                        <strong>Customer Name:</strong> Administrator<br>
+                        <strong>Phone:</strong> N/A<br>
+                        <strong>Order Time:</strong> 12-07-2026 14:03:32<br>
+                        <strong>Total Amount:</strong> ₹261.45
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Quantity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>Gujarati thali</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        Please prepare this order and update the status in your dashboard.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================
+
+================================================================================
+[2026-07-12 14:03:32] Email Sent
+To: admin@example.com
+Subject: Order Confirmation #7 - Food Delivery
+--------------------------------------------------------------------------------
+
+        <html>
+        <head>
+            <style>
+                body { font-family: Arial, sans-serif; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px 8px 0 0; }
+                .content { background: #f9f9f9; padding: 20px; }
+                .order-info { background: white; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #667eea; }
+                .items-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                .total { font-size: 18px; font-weight: bold; color: #667eea; }
+                .footer { text-align: center; padding: 15px; color: #666; font-size: 12px; }
+                .status-badge { display: inline-block; background: #4CAF50; color: white; padding: 5px 15px; border-radius: 20px; }
+            </style>
+        </head>
+        <body>
+            <div class='container'>
+                <div class='header'>
+                    <h1>✓ Order Confirmed!</h1>
+                    <p>Your order has been placed successfully</p>
+                </div>
+                
+                <div class='content'>
+                    <p>Hi Administrator,</p>
+                    
+                    <div class='order-info'>
+                        <strong>Order ID:</strong> #7<br>
+                        <strong>Status:</strong> <span class='status-badge'>CONFIRMED</span><br>
+                        <strong>Restaurant:</strong> THAKOR HOTEL<br>
+                        <strong>Order Time:</strong> 12-07-2026 14:03:32<br>
+                        <strong>Estimated Delivery:</strong> 30-45 minutes
+                    </div>
+                    
+                    <h3>Order Items:</h3>
+                    <table class='items-table'>
+                        <thead>
+                            <tr style='background: #f0f0f0;'>
+                                <th style='padding: 12px; text-align: left;'>Item</th>
+                                <th style='padding: 12px; text-align: center;'>Qty</th>
+                                <th style='padding: 12px; text-align: right;'>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr>
+                <td style='padding: 12px; border-bottom: 1px solid #eee;'>8</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: center;'>1</td>
+                <td style='padding: 12px; border-bottom: 1px solid #eee; text-align: right;'>₹199.00</td>
+            </tr>
+        
+                        </tbody>
+                    </table>
+                    
+                    <div class='order-info'>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Subtotal:</span>
+                            <span>₹199.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Delivery Charge:</span>
+                            <span>₹50.00</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; margin: 10px 0;'>
+                            <span>Tax:</span>
+                            <span>₹12.45</span>
+                        </div>
+                        <div style='display: flex; justify-content: space-between; border-top: 2px solid #667eea; padding-top: 10px; margin-top: 10px;' class='total'>
+                            <span>Total Amount:</span>
+                            <span>₹261.45</span>
+                        </div>
+                    </div>
+                    
+                    <div class='order-info' style='border-left-color: #FF9800;'>
+                        <strong>Delivery Address:</strong><br>
+                        AMRELI ROAD,DHARI BAYPASS,BAGASARA.
+AMRELI
+AMRELI, GUJARAT - 365440
+Phone: 9638420425
+                    </div>
+                    
+                    <p style='margin-top: 20px; color: #666;'>
+                        You can track your order status in your dashboard. We'll send you updates as your order progresses.
+                    </p>
+                </div>
+                
+                <div class='footer'>
+                    <p>© 2026 Food Delivery Platform. All rights reserved.</p>
+                    <p><a href='#' style='color: #667eea; text-decoration: none;'>Track Order</a> | <a href='#' style='color: #667eea; text-decoration: none;'>Help</a></p>
+                </div>
+            </div>
+        </body>
+        </html>
+    
+================================================================================

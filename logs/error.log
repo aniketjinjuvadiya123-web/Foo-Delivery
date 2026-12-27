@@ -1,0 +1,212 @@
+[2026-01-07 17:25:45] GET /food.php error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'description' in 'field list'
+[2026-01-07 17:25:45] Get orders error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'o.restaurant_id' in 'field list' | Context: {"user_id":5}
+[2026-01-07 17:25:58] GET /food.php error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'description' in 'field list'
+[2026-01-16 17:15:35] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:15:39] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:15:39] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:16:18] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:16:23] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:16:25] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:16:27] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:16:29] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:16:33] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:16:36] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:16:52] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:17:06] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:17:09] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:17:11] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:17:14] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:17:16] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:17:20] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:17:22] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:17:26] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:18:47] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:18:56] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:18:57] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:19:00] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:19:06] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:19:12] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:19:18] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:19:29] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:19:33] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:19:35] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:19:50] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:51:20] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:51:42] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:51:42] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:52:36] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:52:36] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:52:42] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-16 17:52:42] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-18 08:19:07] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-18 08:19:19] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-18 08:19:31] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-18 17:43:57] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-18 17:44:05] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-18 17:44:09] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-18 17:44:13] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-18 17:44:16] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 12:54:06] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 12:54:14] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 12:54:25] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 12:54:32] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 12:55:02] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 12:56:19] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:03:22] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:03:29] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:03:33] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":3,"food_id":9,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-19 13:03:39] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":3,"food_id":9,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-19 13:03:48] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":3,"food_id":9,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-19 13:04:11] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":3,"food_id":9,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-19 13:04:24] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:04:50] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:04:57] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:04:58] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":4,"food_id":9,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-19 13:05:03] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":4,"food_id":9,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-19 13:05:18] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":4,"food_id":9,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-19 13:05:30] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":4,"food_id":9,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-19 13:15:55] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:16:05] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:16:10] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:30:54] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:38:50] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:38:51] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 13:39:23] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 17:44:06] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-19 17:44:13] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 16:18:19] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 16:18:25] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 16:18:27] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":3,"food_id":12,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 16:19:46] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 16:19:52] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 16:19:57] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":3,"food_id":13,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 16:20:04] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 16:20:07] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":3,"food_id":13,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 16:20:11] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":3,"food_id":12,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 16:20:32] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 16:20:34] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":3,"food_id":12,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 16:27:30] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 17:03:19] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 18:23:00] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 18:23:08] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 18:23:10] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":4,"food_id":13,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 18:24:22] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-21 18:24:30] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":4,"food_id":13,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 18:24:43] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":4,"food_id":12,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 18:24:48] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":4,"food_id":13,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 18:25:33] Add to cart error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist | Context: {"user_id":4,"food_id":13,"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist"}
+[2026-01-21 18:51:54] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-22 13:02:49] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-22 13:06:33] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-22 13:11:17] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-22 13:11:22] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-22 13:23:21] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-22 13:23:21] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-22 13:27:21] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-22 13:27:21] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 14:38:15] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 14:38:15] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 14:38:19] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 14:38:21] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:32:23] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:32:23] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:32:28] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:32:30] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:41:47] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:42:05] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:42:09] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:42:13] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:42:17] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:42:22] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:42:28] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:43:02] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:43:02] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:43:23] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:43:29] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:43:32] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:44:11] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:46:57] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:47:13] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:47:59] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:48:25] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:50:13] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-23 15:50:13] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:35:43] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:35:43] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:35:46] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:35:49] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:35:55] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:35:58] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:44:03] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:44:11] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:44:15] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:44:15] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:07] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:07] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:11] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:11] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:12] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:12] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:18] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:20] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:24] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:40] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:43] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:49] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:52:52] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:53:12] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:53:13] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:53:15] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:53:20] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:53:22] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:53:48] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:54:17] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:54:29] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:54:38] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:54:40] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:55:01] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-25 19:55:01] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 13:00:55] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 13:00:55] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 13:01:02] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 13:01:04] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 13:01:09] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:19:41] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:19:41] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:19:46] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:19:48] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:20:17] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:20:17] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:20:21] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:20:23] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:20:50] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:20:50] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:22:12] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 17:22:12] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-26 18:51:09] Order created | Context: {"order_id":1,"user_id":3,"total":420,"items_count":2}
+[2026-01-30 17:19:32] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:19:32] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:21:56] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:21:56] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:22:03] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:22:03] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:22:08] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:22:10] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:22:12] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:22:16] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:24:39] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:24:39] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:24:42] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:24:44] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:24:49] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:24:56] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:24:56] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:25:08] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-01-30 17:25:08] Cart view error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[2026-03-12 07:45:29] Order created | Context: {"order_id":1,"user_id":1,"total":1308.3,"items_count":1}
+[2026-03-26 13:58:41] Order created | Context: {"order_id":2,"user_id":2,"total":366.45,"items_count":1}
+[2026-04-23 05:29:52] Order created | Context: {"order_id":3,"user_id":2,"total":366.45,"items_count":1}
+[2026-07-04 15:47:13] Order created | Context: {"order_id":4,"user_id":2,"total":367.5,"items_count":1}
+[2026-07-04 15:51:01] Order created | Context: {"order_id":5,"user_id":2,"total":366.45,"items_count":1}
+[2026-07-12 13:58:59] Order created | Context: {"order_id":6,"user_id":6,"total":156.45,"items_count":1}
+[2026-07-12 14:03:32] Order created | Context: {"order_id":7,"user_id":4,"total":261.45,"items_count":1}

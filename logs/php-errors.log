@@ -1,0 +1,211 @@
+[26-Jan-2026 19:04:56 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[26-Jan-2026 19:19:03 Europe/Berlin] User 3 logged out from ::1
+[26-Jan-2026 19:19:14 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[26-Jan-2026 19:19:20 Europe/Berlin] User 4 logged out from ::1
+[27-Jan-2026 04:14:39 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[27-Jan-2026 04:18:15 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[27-Jan-2026 04:18:22 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'field list'
+[27-Jan-2026 04:18:22 Europe/Berlin] Food items fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'r.rating' in 'field list'
+[28-Jan-2026 18:30:28 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 12:21:10 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [1049] Unknown database 'food-delivery'
+[30-Jan-2026 12:21:10 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [1049] Unknown database 'food-delivery'
+[30-Jan-2026 12:21:12 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [1049] Unknown database 'food-delivery'
+[30-Jan-2026 12:21:12 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [1049] Unknown database 'food-delivery'
+[30-Jan-2026 12:26:21 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [1049] Unknown database 'food-delivery'
+[30-Jan-2026 12:26:21 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [1049] Unknown database 'food-delivery'
+[30-Jan-2026 12:27:08 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 12:27:24 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 12:28:19 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'field list'
+[30-Jan-2026 12:28:19 Europe/Berlin] Food items fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'r.rating' in 'field list'
+[30-Jan-2026 12:28:19 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:28:25 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 12:28:25 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:26 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:26 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:28 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:28 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:29 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:29 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:29 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:29 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:30 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:30 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:30 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:30 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:30 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:30 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 12:36:46 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 12:36:46 Europe/Berlin] Cart count error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 13:13:54 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:13:55 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:13:56 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:13:56 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:13:57 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:13:57 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:13:57 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:13:57 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:13:57 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:13:58 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:11 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:13 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:13 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:14 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:14 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:14 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:14 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:14 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 13:14:17 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function apiError() in C:\xampp1\htdocs\Food Delivery\api\search.php:238
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\Food Delivery\api\search.php on line 238
+[30-Jan-2026 16:53:27 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 17:17:32 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 17:17:55 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 17:17:59 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 17:19:31 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 17:21:55 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 17:22:02 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 17:22:08 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 17:22:12 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 17:24:39 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 17:24:44 Europe/Berlin] Cart details fetch error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'food-delivery.cart' doesn't exist
+[30-Jan-2026 17:24:56 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[30-Jan-2026 17:25:08 Europe/Berlin] Restaurants fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rating' in 'order clause'
+[12-Mar-2026 07:01:52 Europe/Berlin] Database error in add_menu.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[12-Mar-2026 07:45:29 Europe/Berlin] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\Food Delivery\helpers\email.php on line 206
+[12-Mar-2026 07:45:30 Europe/Berlin] Profile action error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'country' in 'field list'
+[23-Mar-2026 17:07:49 Europe/Berlin] Database error in add_menu.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[23-Mar-2026 17:08:11 Europe/Berlin] Database error in add_menu.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[23-Mar-2026 17:08:11 Europe/Berlin] Database error in add_menu.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[25-Mar-2026 18:23:18 Europe/Berlin] User 1 logged out from ::1
+[26-Mar-2026 13:53:26 Europe/Berlin] User 1 logged out from ::1
+[26-Mar-2026 13:58:41 Europe/Berlin] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\Food Delivery\helpers\email.php on line 206
+[26-Mar-2026 13:59:58 Europe/Berlin] User 2 logged out from ::1
+[26-Mar-2026 14:01:02 Europe/Berlin] User 1 logged out from ::1
+[26-Mar-2026 14:01:35 Europe/Berlin] PHP Warning:  Undefined array key "payment_status" in C:\xampp\htdocs\Food Delivery\orders.php on line 463
+[26-Mar-2026 14:03:11 Europe/Berlin] PHP Warning:  Undefined array key "payment_status" in C:\xampp\htdocs\Food Delivery\orders.php on line 463
+[26-Mar-2026 14:03:24 Europe/Berlin] PHP Warning:  Undefined array key "payment_status" in C:\xampp\htdocs\Food Delivery\orders.php on line 463
+[26-Mar-2026 14:03:42 Europe/Berlin] User 2 logged out from ::1
+[23-Apr-2026 05:29:52 Europe/Berlin] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\Food Delivery\helpers\email.php on line 206
+[23-Apr-2026 05:56:15 Europe/Berlin] SQLSTATE[HY000]: General error: 2006 MySQL server has gone away
+[23-Apr-2026 05:56:19 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:19 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:24 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:24 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\Food Delivery\owner\get_my_restaurants.php:16
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Food Delivery\owner\get_my_restaurants.php on line 16
+[23-Apr-2026 05:56:28 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:28 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:28 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\Food Delivery\notifications\get.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Food Delivery\notifications\get.php on line 10
+[23-Apr-2026 05:56:32 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:32 Europe/Berlin] Database connection failed
+[23-Apr-2026 05:56:36 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:36 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:40 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:44 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:44 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\Food Delivery\notifications\get.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Food Delivery\notifications\get.php on line 10
+[23-Apr-2026 05:56:48 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[23-Apr-2026 05:56:52 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[25-Jun-2026 14:17:56 Europe/Berlin] PHP Warning:  Undefined array key "logged_in" in C:\xampp\htdocs\Food Delivery\cart.php on line 51
+[25-Jun-2026 14:17:56 Europe/Berlin] PHP Warning:  Undefined array key "logged_in" in C:\xampp\htdocs\Food Delivery\cart.php on line 51
+[25-Jun-2026 14:28:54 Europe/Berlin] PHP Warning:  Undefined array key "logged_in" in C:\xampp\htdocs\Food Delivery\cart.php on line 51
+[25-Jun-2026 14:28:58 Europe/Berlin] PHP Warning:  Undefined array key "logged_in" in C:\xampp\htdocs\Food Delivery\cart.php on line 51
+[25-Jun-2026 14:28:58 Europe/Berlin] PHP Warning:  Undefined array key "logged_in" in C:\xampp\htdocs\Food Delivery\cart.php on line 51
+[25-Jun-2026 14:33:49 Europe/Berlin] PHP Warning:  Undefined array key "logged_in" in C:\xampp\htdocs\Food Delivery\cart.php on line 51
+[04-Jul-2026 15:47:14 Europe/Berlin] Razorpay API Error Response: {"error":{"code":"BAD_REQUEST_ERROR","description":"Authentication failed"}}
+[04-Jul-2026 15:47:20 Europe/Berlin] Razorpay API Error Response: {"error":{"code":"BAD_REQUEST_ERROR","description":"Authentication failed"}}
+[12-Jul-2026 08:21:08 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[12-Jul-2026 08:21:12 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[12-Jul-2026 08:21:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\xampp\htdocs\Food Delivery\status-check-detailed.php:21
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Food Delivery\status-check-detailed.php on line 21
+[12-Jul-2026 08:33:15 Europe/Berlin] User 4 logged out from ::1
+[12-Jul-2026 08:35:27 Europe/Berlin] User 4 logged out from ::1
+[12-Jul-2026 09:13:10 Europe/Berlin] Database error in add_menu.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[12-Jul-2026 09:13:17 Europe/Berlin] Database error in add_menu.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[12-Jul-2026 09:13:40 Europe/Berlin] Database error in add_menu.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[12-Jul-2026 12:52:05 Europe/Berlin] Image upload error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+[12-Jul-2026 13:00:33 Europe/Berlin] User 1 logged out from ::1
+[12-Jul-2026 13:06:18 Europe/Berlin] User 4 logged out from ::1
+[12-Jul-2026 13:56:31 Europe/Berlin] User 5 logged out from ::1
+[12-Jul-2026 14:05:00 Europe/Berlin] User 4 logged out from ::1
+[30-Jul-2026 19:00:24 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Jul-2026 19:00:28 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
